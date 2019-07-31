@@ -23,6 +23,7 @@ This was a too "tough" load for the AliExpress-board to drive the ESP8266 receiv
 In the first release I used the 3.3V from the Wemos-board to supply the AliExpress board. This turned out to be a too heavy load on the small 3.3Volt regulator and in the next release I used an external 3.3V regulator fed from the 5V USB.
 
 NOTE: Seems Banggood is no longer providing the board used.
-But here is a link to ALiExpress:
-https://www.aliexpress.com/item/32853934408.html?spm=a2g0o.productlist.0.0.61dc15f3MVfuEy&algo_pvid=96c43b31-7f0e-467e-af7b-3e2c6ebd2f3c&algo_expid=96c43b31-7f0e-467e-af7b-3e2c6ebd2f3c-49&btsid=50948271-9633-4327-99e9-de87cbd97343&ws_ab_test=searchweb0_0,searchweb201602_8,searchweb201603_52
+But here is a link to AliExpress:
+[Link to AliExpress](https://www.aliexpress.com/item/32853934408.html)
+
 
