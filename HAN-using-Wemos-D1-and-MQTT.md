@@ -77,7 +77,7 @@ Here is a tabular view of the decoded data:
 </tr></table>
 ## Hourly data
 <table>
-<tr><td> <td>0<td>0<td>01<td>0<td>0<td>Clock and date in meter<td><td>octet-string
+<tr><td>no MQTT<td>0<td>0<td>01<td>0<td>0<td>Clock and date in meter<td><td>octet-string
 <tr><td>cu_act_14<td>1<td>0<td>01<td>8<td>0<td>Cumulative hourly active import energy (A+) (Q1+Q4)<td>kWh<td>double-long-unsigned
 <tr><td>cu_act_23<td>1<td>0<td>02<td>8<td>0<td>Cumulative hourly active export energy (A-) (Q2+Q3)<td>kWh<td>double-long-unsigned
 <tr><td>cu_react_12<td>1<td>0<td>03<td>8<td>0<td>Cumulative hourly reactive import energy (R+) (Q1+Q2)<td>kVArh<td>double-long-unsigned
