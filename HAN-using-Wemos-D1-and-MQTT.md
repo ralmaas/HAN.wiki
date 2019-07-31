@@ -67,6 +67,7 @@ Here is a tabular view of the decoded data:
 </tr></table>
 ## Data every 10 seconds
 <table>
+<th>MQTT<th>1<th>2<th>3<th>4<th>5<th>Text<th>Unit<th>Format
 <tr><td>no MQTT<td>1<td>1<td>00<td>2<td>81<td>OBIS List version identifier<td><td>visible-string
 <tr><td>no MQTT<td>0<td>0<td>60<td>1<td>0<td>Meter -ID (GIAI GS1 -16 digit)<td><td>visible-string
 <tr><td>no MQTT<td>0<td>0<td>60<td>1<td>7<td>Meter type<td><td>visible-string
@@ -83,6 +84,7 @@ Here is a tabular view of the decoded data:
 </tr></table>
 ## Hourly data
 <table>
+<th>MQTT<th>1<th>2<th>3<th>4<th>5<th>Text<th>Unit<th>Format
 <tr><td>no MQTT<td>0<td>0<td>01<td>0<td>0<td>Clock and date in meter<td><td>octet-string
 <tr><td>cu_act_14<td>1<td>0<td>01<td>8<td>0<td>Cumulative hourly active import energy (A+) (Q1+Q4)<td>kWh<td>double-long-unsigned
 <tr><td>cu_act_23<td>1<td>0<td>02<td>8<td>0<td>Cumulative hourly active export energy (A-) (Q2+Q3)<td>kWh<td>double-long-unsigned
