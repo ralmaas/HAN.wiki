@@ -29,5 +29,26 @@ NOTE: Seems Banggood is no longer providing the board used.
 But here is a link to AliExpress:
 [Link to AliExpress](https://www.aliexpress.com/item/32853934408.html)
 
+## Hardware pictures
+![Boards](https://github.com/ralmaas/HAN/blob/master/pictures/hardwareA.png)
+
+![Boards](https://github.com/ralmaas/HAN/blob/master/pictures/hardwareB.png)
+
+A little note on the implementation: I planned to use OTA, but in the meantime I have added a small switch (as can be seen on the second picture) in order to disconnect the AliExpress-board (and the two-transistor buffer) from the ESP8266 Rx-input when reprogramming the board via USB.
+
+# Software
+The software solution is based on stuff I have found on the big WEB....
+
+Primarily via steinjo and roarf. More information can be found as comments in the source code.
+
+I have adapted the decoding of HAN-data to the protocol/structure used by my local provider, Hafslund.
+
+The data from the Smart Meter is delivered in three different "bursts":
+* Every 2.5 second one variable is delivered: actpwr14
+* Every 10 seconds more detailed data is delivered and finally
+* every hour the accumulated figures are delivered
+
+The data in the hourly report is equivalent with the figures displayed on the front of the Smart Meter
+
 
 
