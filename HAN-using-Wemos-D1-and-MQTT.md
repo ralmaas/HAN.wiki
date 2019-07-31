@@ -61,16 +61,15 @@ Here is a tabular view of the decoded data:
 </tr></table>
 ## Data every 10 seconds
 <table>
-<tr><td>actpwr14<td>1<td>0<td>1	<td>7<td>0<td>Active power+ (Q1+Q4)<td>kW<td>double-long-unsigned
-<tr><td> <td>1<td>1<td>00<td>2<td>81<td>OBIS List version identifier<td><td>visible-string
-<tr><td> <td>0<td>0<td>60<td>1<td>0<td>Meter -ID (GIAI GS1 -16 digit)<td><td>visible-string
-<tr><td> <td>0<td>0<td>60<td>1<td>7<td>Meter type<td><td>visible-string
-<tr><td> <td>1<td>0<td>01<td>7<td>0<td>Active power+ (Q1+Q4)<td>kW<td>double-long-unsigned
+<tr><td>no MQTT<td>1<td>1<td>00<td>2<td>81<td>OBIS List version identifier<td><td>visible-string
+<tr><td>no MQTT<td>0<td>0<td>60<td>1<td>0<td>Meter -ID (GIAI GS1 -16 digit)<td><td>visible-string
+<tr><td>no MQTT<td>0<td>0<td>60<td>1<td>7<td>Meter type<td><td>visible-string
+<tr><td>actpwr14<td>1<td>0<td>01<td>7<td>0<td>Active power+ (Q1+Q4)<td>kW<td>double-long-unsigned
 <tr><td>actpwr23<td>1<td>0<td>02<td>7<td>0<td>Active power - (Q2+Q3)<td>kW<td>double-long-unsigned
 <tr><td>reactpwr12<td>1<td>0<td>03<td>7<td>0<td>Reactive power + (Q1+Q2)<td>kVAr<td>double-long-unsigned
 <tr><td>reactpwr34<td>1<td>0<td>04<td>7<td>0<td>Reactive power - (Q3+Q4)<td>kVAr<td>double-long-unsigned
 <tr><td>il1_1<td>1<td>0<td>1F<td>7<td>0<td>IL1 Current phase L1<td>A<td>long-signed
-<tr><td> <td>1<td>0<td>33<td>7<td>0<td>IL2 Current phase L2<td>A<td>long-signed
+<tr><td>no MQTT<td>1<td>0<td>33<td>7<td>0<td>IL2 Current phase L2<td>A<td>long-signed
 <tr><td>il3_3<td>1<td>0<td>47<td>7<td>0<td>IL3 Current phase L3<td>A<td>long-signed
 <tr><td>ul1<td>1<td>0<td>20<td>7<td>0<td>UL1 Phase voltage 4W meter , Line voltage 3W meter<td>V<td>long-unsigned
 <tr><td>ul2<td>1<td>0<td>34<td>7<td>0<td>UL2 Phase voltage 4W meter , Line voltage 3W meter<td>V<td>long-unsigned
