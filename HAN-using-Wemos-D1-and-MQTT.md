@@ -34,6 +34,7 @@ But here is a link to AliExpress:
 
 ![Boards](https://github.com/ralmaas/HAN/blob/master/pictures/hardwareB.png)
 
+# Schematics
 A little note on the implementation: I planned to use OTA, but in the meantime I have added a small switch (as can be seen on the second picture) in order to disconnect the AliExpress-board (and the two-transistor buffer) from the ESP8266 Rx-input when reprogramming the board via USB.
 
 A small schematics of the AliExpress board:
