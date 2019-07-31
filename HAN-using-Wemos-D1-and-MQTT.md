@@ -53,11 +53,15 @@ The data in the hourly report is equivalent with the figures displayed on the fr
 I have chosen to deliver a subset of the received data using MQTT (serial number of the Smart Meter etc is not interesting from a statistical standpoint).
 Here is a tabular view of the decoded data:
 
+## Data every 3 seconds
 <table>
 <tr>
 <th>MQTT<th>1<th>2<th>3<th>4<th>5<th>Text<th>Unit<th>Format
 <tr><td>actpwr14<td>1<td>0<td>1	<td>7<td>0<td>Active power+ (Q1+Q4)<td>kW<td>double-long-unsigned
-<tr><td></tr>
+</tr></table>
+## Data every 10 seconds
+<table>
+<tr><td>actpwr14<td>1<td>0<td>1	<td>7<td>0<td>Active power+ (Q1+Q4)<td>kW<td>double-long-unsigned
 <tr><td> <td>1<td>1<td>00<td>2<td>81<td>OBIS List version identifier<td><td>visible-string
 <tr><td> <td>0<td>0<td>60<td>1<td>0<td>Meter -ID (GIAI GS1 -16 digit)<td><td>visible-string
 <tr><td> <td>0<td>0<td>60<td>1<td>7<td>Meter type<td><td>visible-string
@@ -71,7 +75,9 @@ Here is a tabular view of the decoded data:
 <tr><td>ul1<td>1<td>0<td>20<td>7<td>0<td>UL1 Phase voltage 4W meter , Line voltage 3W meter<td>V<td>long-unsigned
 <tr><td>ul2<td>1<td>0<td>34<td>7<td>0<td>UL2 Phase voltage 4W meter , Line voltage 3W meter<td>V<td>long-unsigned
 <tr><td>ul3<td>1<td>0<td>48<td>7<td>0<td>UL3 Phase voltage 4W meter , Line voltage 3W meter<td>V<td>long-unsigned
-<tr><td></tr>
+</tr></table>
+## Hourly data
+<table>
 <tr><td> <td>0<td>0<td>01<td>0<td>0<td>Clock and date in meter<td><td>octet-string
 <tr><td>cu_act_14<td>1<td>0<td>01<td>8<td>0<td>Cumulative hourly active import energy (A+) (Q1+Q4)<td>kWh<td>double-long-unsigned
 <tr><td>cu_act_23<td>1<td>0<td>02<td>8<td>0<td>Cumulative hourly active export energy (A-) (Q2+Q3)<td>kWh<td>double-long-unsigned
