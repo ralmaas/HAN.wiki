@@ -97,6 +97,8 @@ Here is a tabular view of the decoded data:
 # Next step
 Currently I have one Raspberry set up subscribing to the data and storing it to a MySQL database.
 
+This is used for a graph in Grafana:
+[https://github.com/ralmaas/HAN/blob/master/pictures/kWh_24.png](kWh)
 I also have a MQTT-sensor defined in Home Assistant for receiving the hourly, accumulated power consumption.
 This data is used to draw some small graphs of the power consumption showing the kWh usage and my cost to Hafslund compared to the price fetched from Nordpool (I fetch next days hourly kWh-prices at midnight.
 
