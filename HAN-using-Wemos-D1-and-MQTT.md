@@ -65,6 +65,7 @@ Here is a tabular view of the decoded data:
 <th>MQTT<th>1<th>2<th>3<th>4<th>5<th>Text<th>Unit<th>Format
 <tr><td>actpwr14<td>1<td>0<td>1	<td>7<td>0<td>Active power+ (Q1+Q4)<td>kW<td>double-long-unsigned
 </tr></table>
+
 ## Data every 10 seconds
 <table>
 <th>MQTT<th>1<th>2<th>3<th>4<th>5<th>Text<th>Unit<th>Format
@@ -82,6 +83,7 @@ Here is a tabular view of the decoded data:
 <tr><td>ul2<td>1<td>0<td>34<td>7<td>0<td>UL2 Phase voltage 4W meter , Line voltage 3W meter<td>V<td>long-unsigned
 <tr><td>ul3<td>1<td>0<td>48<td>7<td>0<td>UL3 Phase voltage 4W meter , Line voltage 3W meter<td>V<td>long-unsigned
 </tr></table>
+
 ## Hourly data
 <table>
 <th>MQTT<th>1<th>2<th>3<th>4<th>5<th>Text<th>Unit<th>Format
