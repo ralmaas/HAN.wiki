@@ -8,11 +8,14 @@ This is provided via a RJ-45 connector where data is provided on a Meter-Bus - p
 The bus is at a nominal voltage of 22 Volt with data being sent as pulses pulling the bus low (to around 15 Volt).
 
 The Smart Meter allow custom equipment to draw a small amount of power (700mW) from the port in order to drive customer circuits.
+The baudrate is 2.400.
 
 Note: The port will shut down for a short periode (1 minute ?) if too much power is drawn.
 
 # Hardware
-I am using a small board from AliExpress, based on the _TI TSS721A_-chip. The baudrate is 2.400.
+I am using a small board from AliExpress, based on the _TI TSS721A_-chip.
+
+![AliExpress](https://github.com/ralmaas/HAN/blob/master/pictures/tss721a.png)
 
 The data received is then forwarded to a Wemos D1 Mini (ESP8266) for decoding.
 
