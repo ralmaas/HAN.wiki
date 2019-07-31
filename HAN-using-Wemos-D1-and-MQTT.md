@@ -36,10 +36,10 @@ But here is a link to AliExpress:
 
 A little note on the implementation: I planned to use OTA, but in the meantime I have added a small switch (as can be seen on the second picture) in order to disconnect the AliExpress-board (and the two-transistor buffer) from the ESP8266 Rx-input when reprogramming the board via USB.
 
-A small schematics of the AliExpress board and the added buffer:
+A small schematics of the AliExpress board:
 ![Circuit 1](https://github.com/ralmaas/HAN/blob/master/pictures/schematics_A.png)
 
-and the Wemos D1 Mini circuit:
+and the Wemos D1 Mini circuit with indicators, switch and buffer:
 ![Circuit B](https://github.com/ralmaas/HAN/blob/master/pictures/schematics_B.png)
 # Software
 The software solution is based on stuff I have found on the big WEB....
