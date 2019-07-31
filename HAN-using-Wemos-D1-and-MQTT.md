@@ -49,7 +49,7 @@ Primarily via steinjo and roarf. More information can be found as comments in th
 
 I have adapted the decoding of HAN-data to the protocol/structure used by my local provider, Hafslund.
 
-The data from the Smart Meter is delivered in three different "bursts":
+The data from the Smart Meter is delivered in three different blocks:
 * Every 2.5 second one variable is delivered: actpwr14
 * Every 10 seconds more detailed data is delivered and finally
 * every hour the accumulated figures are delivered
@@ -94,3 +94,10 @@ Here is a tabular view of the decoded data:
 <tr><td>cu_react_24<td>1<td>0<td>04<td>8<td>0<td>Cumulative hourly reactive export energy (R-) (Q3+Q4)<td>kVArh<td>double-long-unsigned
 </table>
 
+# Next step
+Currently I have one Raspberry set up subscribing to the data and storing it to a MySQL database.
+
+I also have a MQTT-sensor defined in Home Assistant for receiving the hourly, accumulated power consumption.
+This data is used to draw some small graphs of the power consumption showing the kWh usage and my cost to Hafslund compared to the price fetched from Nordpool (I fetch next days hourly kWh-prices at midnight.
+
+And finally I have a small Wemos D1 Mini with an OLED display in the kitchen displaying the power consumption based on the 2.5 second update (combined with a small timer used when boiling eggs....)
